@@ -1,4 +1,4 @@
-Once you have obtained your copy of MultiBot/SimpleBot through an authorised source fellow the below steps to create your bot and get it online, installing all the bits and bobs needed.
+Once you have obtained your copy of MultiBot/SimpleBot through an authorised source follow the below steps to create your bot and get it online, installing all the bits and bobs needed.
 
 
 ## Part 1 - Creating The Application
@@ -7,7 +7,7 @@ First off you will need to head into Discords [developer portal](https://discord
 
 ![](https://faxes.zone/imagebanks/axwce.png)
 
-Click on Bot > Add Bot. Then copy the token, you will use this in the `botconfig.json` file. for now, go back to the General Information tab and copy the **Client ID**. Go to the below link and insert the client ID in the URL.
+Click on Bot > Add Bot. Then copy the token, use this in the `botconfig.json` file. once done, go back to the General Information tab and copy the **Client ID**. Go to the below link and insert the client ID in the URL.
 
 https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=8
 
