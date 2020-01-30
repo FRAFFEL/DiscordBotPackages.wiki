@@ -4,4 +4,4 @@ Welcome to the DiscordBotPackages wiki!
 
 - [Setting Up Your Bot](https://github.com/FRAFFEL/DiscordBotPackages/wiki/Setting-Up-Your-Bot)
 
-- [Setting Up Extensions](https://github.com/FRAFFEL/DiscordBotPackages/wiki/Setting-Up-Your-Bot)
+- [Setting Up Extensions](https://github.com/FRAFFEL/DiscordBotPackages/wiki/MultiBot-Extension-Setup)
